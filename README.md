@@ -17,6 +17,16 @@
 
 I'm a software developer finishing a **BSc in Software Engineering (Data Science)** at Daffodil International University. I build apps, work with machine learning, and research how AI can be more reliable, especially for mental health.
 
+```kotlin
+val mobin = Developer(
+    role      = "Software Developer & AI/ML Researcher",
+    education = "BSc in Software Engineering (Data Science), DIU, expected Dec 2026",
+    builds    = listOf("Android apps", "ML models", "NLP pipelines", "3D experiences"),
+    research  = listOf("LLM Robustness", "Explainable AI", "Computational Psychiatry"),
+    openTo    = listOf("Software roles", "Internships", "Research collaborations")
+)
+```
+
 - 🔬 NLP · LLM Robustness · Explainable AI · Computational Psychiatry
 - 📝 14 peer reviews for **PLOS ONE** and **PLOS Digital Health**
 - 🌌 Curious about space science and 3D experiences
@@ -39,16 +49,31 @@ I'm a software developer finishing a **BSc in Software Engineering (Data Science
 <td width="33%" valign="top">
 <h3 align="center">📝 <a href="https://github.com/MahammadMobin/Google-Note">Notes with Gemini</a></h3>
 <p align="center">Notes app with a built-in Gemini AI chatbot, search, pinning and offline access.</p>
+<ul>
+<li>Gemini chatbot via Retrofit</li>
+<li>Create, edit, delete and pin notes</li>
+<li>Works offline with Room</li>
+</ul>
 <p align="center"><sub><b>Kotlin · Compose · Room · Retrofit</b></sub></p>
 </td>
 <td width="33%" valign="top">
 <h3 align="center">🍔 <a href="https://github.com/MahammadMobin/Foodi-Food_Delivery_Application">Foodi</a></h3>
 <p align="center">Food delivery app with secure login, menu filtering and offline order handling.</p>
+<ul>
+<li>Firebase Auth login</li>
+<li>Cloud-synced Supabase profiles</li>
+<li>Online and offline orders</li>
+</ul>
 <p align="center"><sub><b>Kotlin · Firebase · Supabase · Room</b></sub></p>
 </td>
 <td width="33%" valign="top">
 <h3 align="center">🛒 <a href="https://github.com/MahammadMobin/ShopEasy-E-commerce_Mobile_Application">ShopEasy</a></h3>
 <p align="center">E-commerce app with real-time catalog updates and local caching.</p>
+<ul>
+<li>Real-time Firestore catalog</li>
+<li>Cloudinary image delivery</li>
+<li>Caching for weak networks</li>
+</ul>
 <p align="center"><sub><b>Kotlin · Firestore · Cloudinary · Room</b></sub></p>
 </td>
 </tr>
@@ -91,16 +116,23 @@ First author · [Paper](https://zenodo.org/records/20455681)
 
 </details>
 
-## 🏆 Achievements
+## 🏆 Achievements & Leadership
 
-| | |
-|---|---|
-| 🌍 **NASA Space Apps 2024** | Global Nominee, led a team of 5 on *The Butterfly Effect* |
-| 🛰️ **NASA Space Apps 2025** | Galactic Problem Solver, *Window to Earth* |
-| 🤝 **Hult Prize 2024 (DIU)** | Senior Executive, 50+ volunteers and 20+ teams |
-| 🤖 **UIU CSE Fest 2025** | Robotics, Project Show |
-| 💻 **ICSC and IAAC 2025** | Qualification Round |
-| 📜 **Certifications** | Algorithms (Stanford Online), Connected Leadership (Yale), via Coursera |
+| Achievement | What I did | Proof |
+|---|---|---|
+| 🌍 **NASA Space Apps 2024**<br/>Global Nominee | Led a 5-member team on *The Butterfly Effect*, a simulation of interconnected Earth systems under climate change | [Certificate](https://drive.google.com/file/d/1J5BvyS3ZhdnRAOs2R2JLrYxd2N05elSy/view?usp=sharing) · [Project](https://www.spaceappschallenge.org/nasa-space-apps-2024/find-a-team/lost-in-space2/) |
+| 🛰️ **NASA Space Apps 2025**<br/>Galactic Problem Solver | Team Universe 13 built *Window to Earth* in Unreal Engine, a journey from the ISS Cupola to the Neutral Buoyancy Lab | [Certificate](https://drive.google.com/file/d/1Jbwqxie-QHFDcP-NW0oDLnq-B_LECUoe/view?usp=sharing) · [Project](https://www.spaceappschallenge.org/2025/find-a-team/dark-universe/) |
+| 🤖 **UIU CSE Fest 2025**<br/>Project Show | Competed in robotics with team Castle Victorious | [Certificate](https://drive.google.com/file/d/18SgIxXDEBP-2iDOGDdk5Rfk6zDjKQj_g/view?usp=sharing) |
+| 💻 **ICSC 2025**<br/>Qualification Round | Solved five programming problems, with submitted code passing the test cases | [Certificate](https://drive.google.com/file/d/1i03ufKYU23zyl_jwz7rGA1BV6M8OE0Rd/view?usp=sharing) |
+| 🔭 **IAAC 2025**<br/>Qualification Round | Solved five astronomy and astrophysics problems through mathematical modelling | [Certificate](https://drive.google.com/file/d/1zpl3_eZfZzytlr9GjrVyaJ_jQnJexPGs/view?usp=sharing) |
+| 🤝 **Hult Prize 2024 (DIU)**<br/>Senior Executive | Coordinated 50+ volunteers and mentored 20+ student teams | |
+
+## 📜 Certifications
+
+| Course | Provider | Proof |
+|---|---|---|
+| Algorithms Specialization (Prof. Tim Roughgarden) | Stanford Online, Coursera | [Certificate](https://drive.google.com/drive/folders/1DfDGOs0c3kaKwdPbbriqOZTv-Wf6N34r?usp=sharing) |
+| Connected Leadership | Yale University, Coursera | [Certificate](https://drive.google.com/drive/folders/1E8bUQrESKcgXZENl_HHq1W2YX-5kxYed?usp=sharing) |
 
 ## 🌱 Currently Learning
 
