@@ -1,7 +1,4 @@
-<!-- Android Robot Banner -->
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" alt="Android Robot" width="90"/>
-</p>
+
 
 <!-- Animated Typing Banner -->
 <p align="center">
